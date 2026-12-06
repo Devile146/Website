@@ -2,8 +2,8 @@
 // FAHAD TECH - CREDIT SYSTEM (STRICT TRANSACTION)
 // ==========================================
 
-const TOOLKIT_COST = 20;
-const TOOL_COST = 4;
+const TOOLKIT_COST = 25;
+const TOOL_COST = 5;
 
 function checkCredits(requiredCredits) {
     return new Promise((resolve, reject) => {
