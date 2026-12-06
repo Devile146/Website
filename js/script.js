@@ -4,7 +4,7 @@
 
 const CONFIG = {
     WHATSAPP_LINK: "https://wa.me/923251138960",
-    TELEGRAM_LINK: "https://t.me/fahad_tricks_bot",
+    TELEGRAM_LINK: "https://t.me/Tech_Shadow46",
     EMAIL_LINK: "mailto:fahadali2727@gmail.com",
     PREMIUM_WHATSAPP: "https://wa.me/923251138959",
     DEFAULT_AVATAR: "https://raw.githubusercontent.com/Devile146/Website/d9876717d20fcbf1e3d1a898fcedc7f440f2bad1/Dppic.jpg"
